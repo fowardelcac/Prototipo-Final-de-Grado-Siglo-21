@@ -305,7 +305,7 @@ def page1():
 
 def page2():
     st.title("🔬 Análisis de Smart Contracts")
-    st.text("Direccion de prueba: 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045")
+    st.text("Direccion de prueba: 0x6B3595068778DD592e39A122f4f5a5cF09C90fE2")
 
     address = st.text_input(
         "Address del contrato",
