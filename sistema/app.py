@@ -161,7 +161,7 @@ def page1():
 
     st.divider()
 
-    # Gráfico 2: Grafo de interacciones 
+    # Gráfico 2: Grafo de interacciones
     st.subheader("🕸️ Grafo de interacciones on-chain")
 
     _MAX_NODES = 20
@@ -268,7 +268,7 @@ def page1():
             "🔴 - dirección analizada · 🔵 - contraparte."
         )
 
-    # Tablas de datos 
+    # Tablas de datos
     st.divider()
     st.subheader("Tokens actuales")
     if token_balances_df.empty:
@@ -305,14 +305,14 @@ def page1():
 
 def page2():
     st.title("🔬 Análisis de Smart Contracts")
-    st.caption("Ingresá un address de Ethereum para analizar el contrato con Slither.")
+    st.text("Direccion de prueba: 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045")
 
     address = st.text_input(
         "Address del contrato",
         placeholder="0xabc123...",
         max_chars=42,
     )
-    st.text("Direccion de prueba: 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045")
+
     analyze_btn = st.button(
         "Analizar contrato", type="primary", use_container_width=True
     )
